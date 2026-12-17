@@ -24,6 +24,16 @@ christmas-tree-template/
 
 把仓库模板交给对方后，对方只需粘贴 `提示词.txt` 里的提示词，并填写自己的照片文件夹路径；AI 会按模板生成与本项目基本一致的三维圣诞时光树。
 
+## 从仓库获取模板
+
+仓库地址：`https://github.com/jackzhou2225-star/christmas-tree-template`
+
+```powershell
+git clone https://github.com/jackzhou2225-star/christmas-tree-template.git
+```
+
+也可以直接在仓库页面下载 ZIP 后解压。
+
 ## 本地生成
 
 1. 安装依赖：
