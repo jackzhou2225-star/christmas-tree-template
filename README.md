@@ -36,7 +36,7 @@ git clone https://github.com/jackzhou2225-star/christmas-tree-template.git
 
 ## 本地生成
 
-1. 安装依赖：
+1. 安装 Python 3.10 或更高版本，然后安装依赖：
 
 ```powershell
 pip install -r requirements.txt
@@ -64,7 +64,7 @@ python generate.py --photos "D:\照片文件夹" --name "林女士" --date-text 
 副标题=把我们的日常，挂成一棵圣诞树
 ```
 
-4. 打开 `dist/index.html` 预览。
+4. 打开 `dist/index.html` 预览；如果浏览器拦截三维模型，在 `dist` 目录运行 `python -m http.server 8000 --directory dist`，再访问 `http://localhost:8000`。
 
 ## 上线方式
 
