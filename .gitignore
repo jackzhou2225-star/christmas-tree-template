@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.zip
+客户信息.txt
+选片检查.jpg
+二维码.png
+链接.txt
+deploy.json
