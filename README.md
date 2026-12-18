@@ -34,6 +34,18 @@ git clone https://github.com/jackzhou2225-star/christmas-tree-template.git
 
 也可以直接在仓库页面下载 ZIP 后解压。
 
+## AI 执行要求
+
+收到仓库地址和照片文件夹路径后，先阅读本 README，再执行以下流程：
+
+1. 克隆或下载仓库，进入模板根目录，确认 `index.html`、`generate.py`、`assets/realistic_tree_opt.glb`、`assets/three_r128.js`、`assets/GLTFLoader.js` 存在。
+2. 安装 Python 3.10+ 与 `requirements.txt` 依赖。
+3. 从照片文件夹选择 8–24 张清晰、自然、构图完整的照片；排除模糊、显胖、状态差、带平台水印或界面元素的照片。
+4. 运行 `generate.py` 生成方形缩略图、高清大图和 `dist/index.html`。
+5. 保留模板原有三维冷杉树、环形照片挂载、自动旋转、拖拽惯性旋转、轻点大图预览、手机端适配和暖金圣诞视觉；不要改成粒子树、气球树、扁平双片树或低模卡通树。
+6. 只替换照片、称呼、日期和副标题；不要残留示例称呼、私人链接或旧照片。
+7. 生成后检查所有图片、JS、GLB 资源存在，无裂图、空路径；如直接打开被浏览器拦截三维模型，使用 `python -m http.server 8000 --directory dist` 本地预览。
+
 ## 本地生成
 
 1. 安装 Python 3.10 或更高版本，然后安装依赖：
